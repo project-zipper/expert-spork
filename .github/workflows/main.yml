@@ -28,7 +28,7 @@ jobs:
           python - <<'PY'
           import os, json, urllib.request
 
-          with open("api1.json") as f:
+          with open("ai-1.json") as f:
               config = json.load(f)
 
           url = (
