@@ -1,0 +1,19 @@
+
+{
+  "id": "API_1",
+  "name": "ZipAI Gemini",
+  "provider": "google",
+  "enabled": true,
+  "secret": "API_1",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta",
+  "model": "gemini-2.5-flash",
+  "endpoint": "/models/{model}:generateContent",
+  "capabilities": [
+    "chat",
+    "text",
+    "reasoning",
+    "summarization",
+    "writing",
+    "question_answering"
+  ]
+}
